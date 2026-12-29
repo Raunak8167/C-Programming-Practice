@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+#include <string.h>
 struct Student
 {
     int roll;
@@ -15,8 +15,14 @@ int main()
     printf("Enter roll number: ");
     scanf("%d", &s1.roll);
 
+    // Clear the newline left in the input buffer by scanf
+    getchar();
+
     printf("Enter name: ");
-    scanf("%29s", s1.name);
+    fgets(s1.name, sizeof(s1.name), stdin);
+
+    // Remove trailing newline from the name
+    s1.name[strcspn(s1.name, "\n")] = '\0';
 
     printf("Enter age: ");
     scanf("%d", &s1.age);
