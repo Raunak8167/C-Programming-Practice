@@ -10,11 +10,11 @@ struct record
 int main()
 {
     struct record r[] = {
-        {97, "Payal", 9.73},
+        {97, "Alex", 9.73},
         {98, "Priyansh", 8.20},
         {99, "Priyanshu", 8.08},
-        {100, "Raunak Raj", 8.79},
-        {101, "Rudra", 7.89},
+        {100, "Raunak", 8.79},
+        {101, "Ramesh", 7.89},
         {102, "Sara", 8.24},
         {103, "Vikram", 8.34}};
     int n = sizeof(r) / sizeof(r[0]);
